@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>الفهد مول | ELFAHD MALL</title>
+<meta name="description" content="الفهد مول للهدايا والإكسسوارات والعطور - دمنهور">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ background:#080808;
+ color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+}
+
+.page{
+ max-width:480px;
+ margin:auto;
+ padding:28px 20px 35px;
+ text-align:center;
+}
+
+.logo{
+ width:190px;
+ height:190px;
+ object-fit:contain;
+ border-radius:50%;
+ margin:5px auto 15px;
+ display:block;
+ filter:drop-shadow(0 0 15px #c99736);
+}
+
+h1{
+ color:#e7b84f;
+ font-size:32px;
+ margin:8px 0;
+}
+
+.english{
+ color:#d4ad62;
+ letter-spacing:3px;
+ font-size:15px;
+}
+
+.address{
+ color:#c5c5c5;
+ font-size:13px;
+ line-height:2;
+ margin:18px 0 27px;
+}
+
+.heading{
+ color:#e7bd6c;
+ font-size:18px;
+ margin:25px 0 14px;
+}
+
+.links{
+ display:grid;
+ gap:12px;
+}
+
+.link{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:13px;
+ min-height:58px;
+ padding:12px;
+ border:1px solid #9b7536;
+ border-radius:13px;
+ background:linear-gradient(110deg,#282012,#151515);
+ color:#f5d99d;
+ text-decoration:none;
+ font-size:16px;
+ font-weight:bold;
+ transition:.2s;
+ font-family:Tahoma,Arial,sans-serif;
+}
+
+.link:active{
+ transform:scale(.97);
+}
+
+.link i{
+ font-size:24px;
+ width:30px;
+ text-align:center;
+}
+
+.facebook{color:#1877F2}
+.instagram{color:#E4405F}
+.tiktok{color:#fff}
+.telegram{color:#2AABEE}
+.whatsapp{color:#25D366}
+.instapay{color:#A98AFF}
+.vodafone{color:#E60000}
+.maps{color:#34A853}
+
+.payment{
+ background:linear-gradient(110deg,#493518,#20190e);
+}
+
+.copy{
+ cursor:pointer;
+ width:100%;
+}
+
+.note{
+ color:#aaa;
+ font-size:12px;
+ margin-top:8px;
+}
+
+hr{
+ border:0;
+ border-top:1px solid #574323;
+ margin:25px 0;
+}
+
+.footer{
+ color:#b99a5e;
+ font-size:12px;
+ line-height:2;
+ margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+<main class="page">
+
+<img class="logo" src="logo.png" alt="شعار الفهد مول">
+
+<h1>الفهد مول</h1>
+<div class="english">ELFAHD MALL</div>
+
+<div class="address">
+للهدايا والإكسسوارات والعطور<br>
+البحيرة - دمنهور<br>
+شارع سعد زغلول بجوار مسجد الحبشي<br>
+أمام السجل المدني
+</div>
+
+<div class="heading">تابعنا وتواصل معنا</div>
+
+<div class="links">
+
+<a class="link" href="https://fb.com/elfahd.mall" target="_blank">
+<i class="fa-brands fa-facebook facebook"></i>
+FACEBOOK
+</a>
+
+<a class="link" href="https://instagram.com/Elfahd_mall" target="_blank">
+<i class="fa-brands fa-instagram instagram"></i>
+INSTAGRAM
+</a>
+
+<a class="link" href="https://tiktok.com/@elfahdmall" target="_blank">
+<i class="fa-brands fa-tiktok tiktok"></i>
+TIKTOK
+</a>
+
+<a class="link" href="https://t.me/elfahdmall1" target="_blank">
+<i class="fa-brands fa-telegram telegram"></i>
+TELEGRAM 1
+</a>
+
+<a class="link" href="https://t.me/elfahdmall2" target="_blank">
+<i class="fa-brands fa-telegram telegram"></i>
+TELEGRAM 2
+</a>
+
+<a class="link" href="https://wa.me/201119331111" target="_blank">
+<i class="fa-brands fa-whatsapp whatsapp"></i>
+WHATSAPP
+</a>
+
+</div>
+
+<hr>
+
+<div class="heading">طرق الدفع</div>
+
+<div class="links">
+
+<a class="link payment"
+href="https://ipn.eg/S/fahdkaram/instapay/3wwH6F"
+target="_blank">
+<i class="fa-solid fa-wallet instapay"></i>
+INSTAPAY
+</a>
+
+<button class="link payment copy" onclick="copyText()">
+<i class="fa-solid fa-money-bill-wave vodafone"></i>
+VODAFONE CASH
+</button>
+
+<div class="note">
+رقم المحفظة: 01061111949
+</div>
+
+</div>
+
+<hr>
+
+<div class="heading">زورونا في المحل</div>
+
+<a class="link" href="https://maps.app.goo.gl/brdYaJ54Lsk6iQCz5?g_st=ac" target="_blank">
+<i class="fa-solid fa-location-dot maps"></i>
+GOOGLE MAPS
+</a>
+
+<div class="footer">
+ELFAHD MALL © 2026<br>
+ALL RIGHTS RESERVED
+</div>
+
+</main>
+
+<script>
+function copyText(){
+ navigator.clipboard.writeText("01061111949")
+ .then(()=>alert("تم نسخ رقم فودافون كاش"))
+ .catch(()=>alert("رقم المحفظة: 01061111949"));
+}
+</script>
+
+</body>
+</html>
